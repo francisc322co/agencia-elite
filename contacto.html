@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto | ÉLITE</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+        <div class="overlay-texture"></div> <!-- Textura de grano premium -->
+
+<header id="header" class="scrolled">
+    <div class="container nav-container">
+        <div class="logo-scroll"><img src="LogoElite.png" alt="Logo"></div>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="inicio.html">Nosotros</a></li>
+                <li><a href="servicio.html">Servicios</a></li>
+                <li><a href="portafolio.html">Portafolio</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="contacto" style="margin-top: 80px;">
+
+    <!-- Atmósfera de partículas para coherencia visual -->
+<div class="particles-container"></div>
+
+    <div class="container">
+        <div class="text-center">
+            <h2 class="gold-text">Contacto</h2>
+            <p>¿Listo para llevar tu marca al siguiente nivel?</p>
+        </div>
+
+<form id="formConfigurador" class="carrito-container">
+    <div class="form-step">
+        <label class="gold-text">1. ¿Qué pilar deseas fortalecer?</label>
+        <div class="opciones-grid">
+            <div class="opcion-card" data-valor="Branding">
+                <span>🎨</span> <p>Identidad</p>
+            </div>
+            <div class="opcion-card" data-valor="IA Marketing">
+                <span>🤖</span> <p>Estrategia IA</p>
+            </div>
+            <div class="opcion-card" data-valor="Ventas 360">
+                <span>📈</span> <p>ROI & Ventas</p>
+            </div>
+        </div>
+        <input type="hidden" id="objetivo-seleccionado" required>
+    </div>
+
+<div class="form-group">
+    <label class="gold-text">2. Tus datos de contacto</label>
+    <div class="form-group-row">
+        <input type="text" id="nombre" placeholder="Escribe tu nombre aquí..." required>
+        <input type="email" id="email" placeholder="Tu mejor correo..." required>
+    </div>
+</div>
+
+
+    <div class="form-group">
+        <label class="gold-text">3. Tu Visión</label>
+        <textarea id="vision" placeholder="Describe el proyecto de tus sueños..." rows="4" required></textarea>
+    </div>
+
+    <button type="submit" class="btn-glow" style="width: 100%;">ENVIAR MI VISIÓN ÉLITE</button>
+</form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 ÉLITE - Agencia de Marketing y Publicidad Digital</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

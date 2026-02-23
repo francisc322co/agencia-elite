@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Servicios | ÉLITE</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+        <div class="overlay-texture"></div> <!-- Textura de grano premium -->
+
+<header id="header" class="scrolled">
+    <div class="container nav-container">
+        <div class="logo-scroll"><img src="LogoElite.png" alt="LogoElite"></div>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="inicio.html">NOSOTROS</a></li>
+                <li><a href="servicio.html">SERVICIOS</a></li>
+                <li><a href="portafolio.html">PORTAFOLIO</a></li>
+                <li><a href="contacto.html">CONTACTO</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="container" style="margin-top: 150px;">
+
+    <!-- Atmósfera de partículas para coherencia visual -->
+<div class="particles-container"></div>
+
+    <div class="hero-text-box">
+        <span class="badge">SOLUCIONES 360°</span>
+        <h1>PLANES <span class="gold-text">ESTRATÉGICOS</span></h1>
+        <p>Estrategias potenciadas por IA para resultados medibles.</p>
+    </div>
+
+    <!-- TARJETAS DE PLANES -->
+    <div class="planes-grid">
+        <div class="plan">
+            <h3>Plan Emprendedor</h3>
+            <div class="price">$350.000</div>
+            <ul>
+                <li>Diseño de Logo Profesional</li>
+                <li>Manual de Identidad Visual</li>
+                <li>3 piezas para redes</li>
+            </ul>
+            <button class="btn-glow agregar" data-nombre="Plan Emprendedor" data-precio="350000">Agregar al Carrito</button>
+        </div>
+
+        <div class="plan featured">
+            <div class="badge">MÁS POPULAR</div>
+            <h3>Crecimiento Digital</h3>
+            <div class="price">$700.000</div>
+            <ul>
+                <li>Estrategia Publicitaria 360°</li>
+                <li>Segmentación con IA</li>
+                <li>Campañas Meta & Google</li>
+            </ul>
+            <button class="btn-glow agregar" data-nombre="Crecimiento Digital" data-precio="700000">Agregar al Carrito</button>
+        </div>
+
+        <div class="plan">
+            <h3>Premium 360°</h3>
+            <div class="price">$1.200.000</div>
+            <ul>
+                <li>Auditoría Mensual</li>
+                <li>Pruebas A/B</li>
+                <li>Optimización Continua</li>
+            </ul>
+            <button class="btn-glow agregar" data-nombre="Premium 360°" data-precio="1200000">Agregar al Carrito</button>
+        </div>
+    </div>
+
+<!-- CARRITO ESTILIZADO -->
+<section class="carrito-container">
+    <div class="carrito-header">
+        <h2 class="gold-text">TU SELECCIÓN</h2>
+    </div>
+    
+    <ul id="lista-carrito" class="lista-estilizada">
+        <!-- Los productos aparecerán aquí dinámicamente -->
+    </ul>
+
+    <div class="carrito-footer">
+        <div class="total-box">
+            <p>TOTAL: <span class="gold-text">$</span><span id="total">0</span></p>
+        </div>
+        <div class="btn-group-carrito">
+            <button id="comprar-ahora" class="btn-glow">COMPRAR AHORA</button>
+            <button id="limpiar" class="btn-ghost">Limpiar Carrito</button>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 ÉLITE - Agencia de Marketing y Publicidad Digital</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
